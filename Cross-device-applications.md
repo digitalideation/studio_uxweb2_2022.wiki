@@ -1,6 +1,6 @@
 Cross-device applications run on multiple devices at the same time and there is interaction between the devices. The design and development of cross-device is an active research topic. 
 
-![A cross-device scenario](/images/cross-device.jpg)
+![A cross-device scenario](./images/cross-device.jpg)
 
 
 ## Resources
