@@ -2,7 +2,7 @@ Cross-device applications run on multiple devices at the same time and there is 
 
 ![A cross-device scenario](./images/cross-device.jpg)
 
-[![Example cross-device application on YouTube](http://img.youtube.com/vi/HoSaO5X_TlA/2.jpg)](https://www.youtube.com/watch?t=230&v=HoSaO5X_TlA&feature=youtu.be "Example cross-device application")
+[![Example cross-device application on YouTube](http://img.youtube.com/vi/HoSaO5X_TlA/3.jpg)](https://www.youtube.com/watch?t=230&v=HoSaO5X_TlA&feature=youtu.be "Example cross-device application")
 
 ## Resources
 * [Example cross-device application](https://youtu.be/HoSaO5X_TlA?t=230)
