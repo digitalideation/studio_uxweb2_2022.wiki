@@ -13,16 +13,23 @@ Der Fokus kann auf Sound gelegt und die Geräte als Instrumente benutzt werden. 
 [[images/Arbeiten_2020/Karin-Fischer.jpg\| width=600px]]<br/>
 [[images/Arbeiten_2020/Christoph-Schmid.jpg\| width=600px]]<br/>
 [[images/Arbeiten_2020/Andre-Legier.jpg\| width=600px]]<br/>
-[[images/IMG_5864.jpg\| width=600px]]<br/>
+[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
 
 ## Code
-Dariush Mehdiaraghi 
-Online unter: https://digital-orchestra.herokuapp.com/
-Code:         https://github.com/Dariush-Mehdiaraghi/Digital-Orchestra
-André Lergier
-Github: https://github.com/andre-lergier/hslu-studio-web-2
-Link: http://studio-web-2.hslu.lergier.ch/
-Link 2: https://studio-web-2.herokuapp.com/
+Dariush Mehdiaraghi <br/>
+[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
+Online unter: https://digital-orchestra.herokuapp.com/<br/>
+[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
+Code:         https://github.com/Dariush-Mehdiaraghi/Digital-Orchestra<br/>
+[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
+André Lergier<br/>
+[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
+Github: https://github.com/andre-lergier/hslu-studio-web-2<br/>
+[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
+Link: http://studio-web-2.hslu.lergier.ch/<br/>
+[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
+Link 2: https://studio-web-2.herokuapp.com/<br/>
+[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
 
 # Ausgang -- Projekte
 * [Digital Ballet](https://www.maind.supsi.ch/portfolio/2015-16/cas1/piano-synth)
