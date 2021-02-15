@@ -11,7 +11,7 @@ Schau den Film Optical Poem von Oscar Fischinger: Oskar Fischinger, Optical Poem
 Erstelle eine einfache Transformationsreihe. Verändere schrittweise einen Parameter einer
 geometrischen Form, wie z.B. Strichstärke/Kontur, Morphologie/Form,
 Rotation oder Position im Bezugssystem. Kombiniere und variiere
-auch die gleichzeitige Änderung zweier oder mehrerer Parameter.
+auch die gleichzeitige Änderung zweier oder mehrerer Parameter.<br/><br/>
 [[images/Transformation/transformation1.png\| width=300px]]<br/>
 [[images/Transformation/transformation2.png\| width=300px]]<br/>
 
