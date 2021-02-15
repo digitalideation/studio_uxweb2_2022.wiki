@@ -1,5 +1,3 @@
-# Illustrator, SVG, SASS
-
 ## Illustrator Transformationen und Effekte
 
 ## SVG
