@@ -40,6 +40,8 @@ https://tympanus.net/codrops/2019/02/19/svg-filter-effects-creating-texture-with
 
 ***
 ### Übung1
+Arbeite durch das Tutorial von Florence Maurice: https://www.linkedin.com/learning/animationen-in-css3/willkommen-zu-animationen-in-css3-2
+### Übung2
 Platziere eine Form in der Mitte des Screens und animiere über transform einzelne Eigenschaften der Form. <br/>
 Beispiel:<br/>
 `transform: rotate(20deg);`<br/>
@@ -48,17 +50,17 @@ Weise die Transformation über einen Hover zu und benutze Transition, um die Lä
 Beispiel auf Codepen: https://codepen.io/braican/pen/kyHFc <br/>
 Übersicht aller Eigenschaften, die animiert werden können: <br/>
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties
-### Übung2
+### Übung3
 Lies nochmals die Animation Properties: https://www.w3schools.com/css/css3_animations.asp <br/>
 Erstelle eine Animation mit Keyframes und weise die Animation deiner Form zu. <br/>
 Beispiel auf Codepen: https://codepen.io/tutsplus/pen/dXkppB
 
-### Übung3
+### Übung4
 Lies den Artikel über Timing Functions: https://tympanus.net/codrops/css_reference/timing-function_value/<br/>
 Probiere verschiedene `transition-timing-function` aus. <br/>
 Generier eine eigene Cubic-Bezier Kurve mit diesem Tool: https://cubic-bezier.com/
 
-### Übung4
+### Übung5
 
 Lies den Beitrag von Tobias Ahlin: https://tobiasahlin.com/blog/curved-path-animations-in-css/<br/>
 Mache eine komplexere Animation über verschiedene Layers. <br/>
@@ -67,14 +69,14 @@ Falls ihr svg Elemente per CSS je um ihr eigenes Zentrum drehen (oder skalieren)
 `transform-origin: center;`<br/>
 auf das Element setzen<br/>
 
-### Übung5
+### Übung6
 Probiere verschiedene Blend-Modes aus und weise sie deiner Form zu. <br/>
 https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode <br/>
 Beispiel: https://codepen.io/hzuellig/pen/gOpmpwZ <br/>
 Beziehe dich auf die Vordergrund/Hintergrund Themen der Op-Art.<br/>
 
 
-### Übung6
+### Übung7
 Beispiel: [SVG Clipping](files/mask1.zip) <br/>
 Studiere das Beispiel -- ein SVG Pfad wird hier als Maskierung benutzt. Zusätzlich wird er animiert. <br/>
 Mehr Info zu SVG Clipping Path<br/>
