@@ -73,11 +73,8 @@ https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode <br/>
 Beispiel: https://codepen.io/hzuellig/pen/gOpmpwZ <br/>
 Beziehe dich auf die Vordergrund/Hintergrund Themen der Op-Art.<br/>
 
-### Übung6
-Triggere die Animation über ein Event. (Pure Javascript, JQuery). <br/>
-https://css-tricks.com/controlling-css-animations-transitions-javascript/
 
-### Übung7
+### Übung6
 Beispiel: [SVG Clipping](files/mask1.zip) <br/>
 Studiere das Beispiel -- ein SVG Pfad wird hier als Maskierung benutzt. Zusätzlich wird er animiert. <br/>
 Mehr Info zu SVG Clipping Path<br/>
