@@ -16,17 +16,6 @@
     </ul>
     </li>
     
-    <li>Design
-     <ul>
-     <li a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Node.JS-and-Socket.IO-for-Designers">Node.JS and Socket.IO for Designers</li>
-     <li a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Op-Art">Op Art</li>
-     <li a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Playful-CSS">Playful CSS</li>
-     <li a href="">Illustrator, SVG, SASS</li>
-     <li a href="">Parametrisierung und Transformation</li>
-     <li a href="">P5JS</li>
-     <li a href="">Javascript Events und CSS</li>
-    
-    </ul>
-    </li>
+   
 
 </ul>
