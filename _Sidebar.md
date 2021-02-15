@@ -16,7 +16,7 @@
      <ul><li><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Op-Art">Op Art</a></li>
      <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Playful-CSS">Playful CSS</a></li>
      <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Node.JS-and-Socket.IO-for-Designers">Node.JS and Socket.IO for Designers</a></li>
-     <li >Illustrator, SVG, SASS</li>
+     <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Illustrator,-SVG,-SASS">Illustrator, SVG, SASS</a></li>
      <li >Parametrisierung und Transformation</li>
      <li >P5JS</li>
      <li >Javascript Events und CSS</li></ul> </li>
