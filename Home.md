@@ -9,17 +9,17 @@ Der Fokus kann auf Sound gelegt und die Geräte als Instrumente benutzt werden. 
 
 # Auswahl Projekte 2020
 ## Screenshots
-[[images/Arbeiten_2020/Giada.jpg\| width=600px]]<br/>
-[[images/Arbeiten_2020/Karin-Fischer.jpg\| width=600px]]<br/>
-[[images/Arbeiten_2020/Christoph-Schmid.jpg\| width=600px]]<br/>
-[[images/Arbeiten_2020/Andre-Legier.jpg\| width=600px]]<br/>
+[[images/Arbeiten_2020/Giada.jpg\| width=600px]]<br/>Giada Rastelli<br/>
+[[images/Arbeiten_2020/Karin-Fischer.jpg\| width=600px]]<br/>Karin Fischer<br/>
+[[images/Arbeiten_2020/Christoph-Schmid.jpg\| width=600px]]<br/>Christoph Schmid<br/>
+[[images/Arbeiten_2020/Andre-Legier.jpg\| width=600px]]<br/>André Legier<br/>
 [[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
 
 ## Code
-Dariush Mehdiaraghi <br/>
+**Dariush Mehdiaraghi** <br/>
 Online unter: https://digital-orchestra.herokuapp.com/<br/>
 Code:         https://github.com/Dariush-Mehdiaraghi/Digital-Orchestra<br/>
-André Lergier<br/>
+**André Lergier**<br/>
 Github: https://github.com/andre-lergier/hslu-studio-web-2<br/>
 Link: http://studio-web-2.hslu.lergier.ch/<br/>
 Link 2: https://studio-web-2.herokuapp.com/<br/>
