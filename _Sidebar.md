@@ -11,10 +11,7 @@
         <li a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Protocols">Protocolls</li>
         <li a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Sensors-on-the-web">Sensors on the Web</li>
         <li a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/System-architectures-and-latency">System architectures and latency</li>
-        <li a href=https://github.com/digitalideation/studio_webmobile2_2021/wiki/Technical-diagrams-and-tools-for-drawing-them">Technical diagrams and tools for drawing them</li>
-
-    </ul>
-    </li>
+        <li a href=https://github.com/digitalideation/studio_webmobile2_2021/wiki/Technical-diagrams-and-tools-for-drawing-them">Technical diagrams and tools for drawing them</li></ul></li>
     
    
 
