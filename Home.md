@@ -13,7 +13,7 @@ Der Fokus kann auf Sound gelegt und die Geräte als Instrumente benutzt werden. 
 [[images/Arbeiten_2020/Karin-Fischer.jpg\| width=600px]]<br/>Karin Fischer<br/>
 [[images/Arbeiten_2020/Christoph-Schmid.jpg\| width=600px]]<br/>Christoph Schmid<br/>
 [[images/Arbeiten_2020/Andre-Legier.jpg\| width=600px]]<br/>André Legier<br/>
-[[images/Projekte/IMG_5864.jpg\| width=600px]]<br/>
+
 
 ## Code
 **Dariush Mehdiaraghi** <br/>
