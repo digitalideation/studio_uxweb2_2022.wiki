@@ -15,7 +15,7 @@ Der Fokus kann auf Sound gelegt und die Geräte als Instrumente benutzt werden. 
 [[images/Arbeiten_2020/Andre-Legier.jpg\| width=600px]]<br/>André Legier<br/>
 
 
-## Code
+## Code Repos und Links
 **Miro Bossert**<br/>
 Github: https://github.com/mirobossert/websocket-animation<br/>
 Link: https://github.com/mirobossert/websocket-animation<br/>
@@ -37,11 +37,8 @@ Link 2: https://studio-web-2.herokuapp.com/<br/>
 **Dariush Mehdiaraghi** <br/>
 Online unter: https://digital-orchestra.herokuapp.com/<br/>
 Code:         https://github.com/Dariush-Mehdiaraghi/Digital-Orchestra<br/>
-
-
 **Giada Rastelli**<br/>
 https://github.com/giadarastelli/ripple-effect-animation<br/>
-
 **Christoph Schmid**<br/>
 Github: https://github.com/Captainelvis/FlowField<br/>
 Link: https://flowfield.herokuapp.com<br/>
