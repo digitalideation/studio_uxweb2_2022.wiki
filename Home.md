@@ -1,9 +1,9 @@
 Projektbriefing
 
-# Device Dance
-
-Das Ziel des Projekts ist es, eine beliebige Anzahl von Maschinen zu benutzen, um einen Ablauf aus Interaktion / Sound und / oder Visuellem zu schaffen.
-Auf jedem angeschlossenen Gerät setzt sich die Aufführung fort, antwortet, verändert sich. Die Bilder bewegen sich von einer Maschine zur anderen. 
+# Device Dance – Multi Device Applikation
+Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Applikationen zu verstehen, was aber, falls sich beliebig Devices zuschalten könnten und die Applikation würde automatisch auf den gesamten verfügbaren Platz reagieren?<br/> Was, wenn Reihenfolge, Grösse und Position der Devices bekannt wäre? Das Design und die Entwicklung von Cross Device Applikationen ist ein aktives Forschungsfeld (siehe https://github.com/digitalideation/studio_webmobile2_2021/wiki/Introduction-to-cross-device-applications). Es gibt noch nicht so viele Anwendungen auf dem Markt. <br/> 
+Das Ziel des Projekts ist es, eine beliebige Anzahl von Maschinen zu benutzen, um Interaktionen zu ermöglichen / ein Spiel oder Ablauf aus Sound und / oder Visuellem zu schaffen.<br/>
+Auf jedem angeschlossenen Gerät setzt sich die Applikation fort, antwortet, verändert sich. Die Bilder bewegen sich von einer Maschine zur anderen. 
 Statt eines gängigen Chat-Protokolls werden Informationen über Farben, Proportionen, Sound etc. zwischen den Geräten ausgetauscht.
 Der Fokus kann auf Sound gelegt und die Geräte als Instrumente benutzt werden. Er kann aber auch auf bewegtem Bild / Animation liegen und die Geräte werden als Bildfläche benutzt. Schlussendlich kann auch das Zusammenspiel von Sound und Visuellem thematisiert werden. Der User kann als Träger eines Gerät integriert werden, indem ihm die Möglichkeit gegeben wird, über den Einstieg ins Netzwerk an der Aufführung zu partizipieren. Oder er kann über Stimme, Bewegung, Interaktion etc. in die Abläufe eingreifen.
 
