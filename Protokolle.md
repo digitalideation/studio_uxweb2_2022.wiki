@@ -1,3 +1,6 @@
+[[images/Abb619demcomputerinshirngeschaut.jpg\| width=600px]]<br/>
+Illustration by Susanne Staubli, Eckart Zitzler,  Creative Commons Attribution-NonCommercial 4.0 International License
+
 # Unterschied HTTP Protokoll und WS (websocket) Protokoll
 Soll eine Website aufgerufen werden, muss der Client bei HTTP erst eine Anfrage an den Server senden. Erst dann kann dieser Antworten und die gewünschten Inhalte liefern. Für jede neue Datenlieferung muss eine neue Anfrage gestellt werden. Die Seite wird mit den neuen Daten vom Browser gerendert und angezeigt. Dieses Frage Antwort System macht das Laden von neuen Inhalten schwerfällig. 
 Du kannst dir HTTP vorstellen, wie ein telefonisches Beratungsgespräch, bei dem du für jede Frage zuerst anrufen musst. Nachdem du deine Frage gestellt hast und die Antwort bekommen, wird die Verbindung unterbrochen. Für die nächste Frage musst du wieder anrufen. Aus Sicherheitsaspekten macht das Sinn. Du bekommst nichts geliefert, das du nicht angefragt hast.<br/><br/>
