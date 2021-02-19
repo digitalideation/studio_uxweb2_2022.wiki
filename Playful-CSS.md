@@ -27,6 +27,7 @@ Falls du die Konzepte vorgängig nochmals repetieren möchtest, findest du unten
 
 ## CSS Custom Bezier Curves
 * https://developer.mozilla.org/en-US/docs/Web/CSS/easing-function#Timing_functions
+* Eigene Kurve entwerfen https://cubic-bezier.com/
 
 ## Mix blend mode
 * https://developer.mozilla.org/de/docs/Web/CSS/mix-blend-mode
