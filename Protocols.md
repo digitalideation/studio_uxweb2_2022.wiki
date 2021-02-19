@@ -1,7 +1,11 @@
 How would you build a cross-device application? How can devices communicate with each other? Which protocols do you know? How do you choose the right one?
 
-## Introduction to web protocols
-Which protocols do you know? We will draw their communication patterns in [this Miro board](https://miro.com/app/board/o9J_lZaF1LU=/).
+## Your task
+* Research HTTP, WebSocket, WebRTC and Server-sent events. For each protocol, draw the communication patterns in [this Miro board](https://miro.com/app/board/o9J_lZaF1LU=/). HTTP is already there as an example.
+* Read the HTTP deep dive section below and try to anwser the questions.
+* Do the Postman exercise.
+* Do the socket.io tutorial.
+
 
 ## HTTP deep dive
 Try to answer the following questions using the resources listed below. Answer the questions for yourself, you don't need to hand-in anything.
@@ -41,14 +45,10 @@ Modern browser developer tools come with a _network_ tab to help you find issues
 Socket.io is a library for real-time, bidirectional and event-based communication. Under the hood it uses WebSockets, but is a bit easier to use and provides additional functionality on top.
 We will work through the [Socket.io tutorial](https://socket.io/get-started/chat/) together. Alternatively you can work through it by yourself. If you have time left, choose some of the exercise listed as _Homework_ and try implement them.
 
-### Websocket resources
+## Resources
+
+### Websocket 
 * [WebSockets on MDN](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
-
-## Optional further reading
-
-### HTTPS and HTTP/2
-* [HTTPS](https://developers.google.com/search/docs/advanced/security/https?hl=en&visit_id=637460591423716973-1265265362&rd=1)
-* [Evolution of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Evolution_of_HTTP)
 
 ### WebRTC
 * [WebRTC Introduction](https://webrtc.org/)
@@ -57,3 +57,10 @@ We will work through the [Socket.io tutorial](https://socket.io/get-started/chat
 ### Server-sent events
 * [Server-sent events introduction](https://developer.mozilla.org/en-US/docs/Web/API/Server-sent_events)
 * [WebSocket vs. server-sent events](https://www.telerik.com/blogs/websockets-vs-server-sent-events)
+
+## Optional further reading
+
+### HTTPS and HTTP/2
+* [HTTPS](https://developers.google.com/search/docs/advanced/security/https?hl=en&visit_id=637460591423716973-1265265362&rd=1)
+* [Evolution of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP/Evolution_of_HTTP)
+
