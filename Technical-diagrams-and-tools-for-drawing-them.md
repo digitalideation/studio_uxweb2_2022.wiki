@@ -4,7 +4,7 @@
 
 You are free to use any tool you want. Below you can find some suggestions. The diagrams can change as your project evolves.
 
-
+## Diagrams 
 Diagrams are an important part of a technical documentation. They help someone new to the project (or your future self) to get a quick understanding of your system. They can also help you when you plan your system before you start implementing. Diagrams can be drawn a different levels of abstraction and focus on different parts of your system. In this course, you are required to hand-in a sequence diagram describing the communication and a system architecture diagram that shows the most important components in your system and how they related to each other.
 
 * [UML modelling language](https://en.wikipedia.org/wiki/Unified_Modeling_Language). A modelling language that offers multiple standard ways to model a system, for example with sequence diagrams.
