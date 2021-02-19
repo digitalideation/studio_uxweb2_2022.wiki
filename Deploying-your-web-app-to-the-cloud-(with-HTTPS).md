@@ -1,4 +1,7 @@
-Accessing most sensor APIs or the camera requires that your web application is served over HTTPS. There are multiple ways to deploy your web application so that it has HTTPS. In Studio 1, we used Netlify. However, Netlify can only serve static resources (HTML, JS). Which means it can not run your back-end Node.js server. In this class, I will introduce the following two options to choose from:
+## Your task (optional, but recommended)
+* Deploy your application to the cloud. You can use one of the options below or propose an alternative.
+
+Accessing most sensor APIs or the camera requires that your web application is served over HTTPS. There are multiple ways to deploy your web application so that it has HTTPS. In Studio 1, we used Netlify. However, Netlify can only serve static resources (HTML, JS). Which means it can not run your back-end Node.js server. In this classe, I propose the following two options to choose from:
 
 ### Option 1: Heroku
 An easy way to deploy a Node.js application to the cloud is [Heroku](https://www.heroku.com/). Heroku falls into the Platform-as-a-service model. You don't have to install or maintain Node.js, but you only have to specify the version you want to use. You get HTTPS out of the box with a URL in the Heroku domain. I recommend this approach, if you want to focus on the development of your application instead of administrating your infrastructure.
