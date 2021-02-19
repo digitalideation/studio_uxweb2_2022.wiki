@@ -1,6 +1,6 @@
 The research paper describes 3 phases of interaction with cross-device applications.
 
-## Your task (in groups)
+## Your task (in the group)
 * Read Chapter 7 and look at Table 3 in the paper.
 * For phase 1 (Configuration): find an interaction technique from the references (preferably with a video) and show it to the group. Discuss if this technique would be suitable to use in your own application (in terms of complexity  and required sensors).
 * For phase 2 (Content engagement): find an interaction technique from the references (preferably with a video) and show it the group. Discuss if this technique would be suitable to use in your own application (in terms of complexity  and required sensors).
