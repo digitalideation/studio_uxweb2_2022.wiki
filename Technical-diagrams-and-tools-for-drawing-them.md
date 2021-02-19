@@ -1,5 +1,5 @@
 ## Your task
-* Draw an architectural diagram for your project
+* Draw a system architecture diagram for your project
 * Draw a sequence diagram for your project
 
 You are free to use any tool you want. Below you can find some suggestions. The diagrams can change as your project evolves.
