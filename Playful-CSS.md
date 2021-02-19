@@ -14,6 +14,7 @@ Falls du die Konzepte vorgängig nochmals repetieren möchtest, findest du unten
 
 ***
 ## CSS Animations Tutorials, Referenzen
+* Intro LinkedIn Tutorial: https://www.linkedin.com/learning/animationen-in-css3/transforms-transitions-und-animations
 * Übersicht Transform: https://www.w3schools.com/css/css3_2dtransforms.asp
 * Übersicht Keyframe Animationen: https://www.w3schools.com/css/css3_animations.asp
 * Übersicht Transition: https://www.w3schools.com/css/css3_transitions.asp
