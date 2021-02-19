@@ -15,5 +15,6 @@ Diagrams are an important part of a technical documentation. They help someone n
 * [PlantUML](https://plantuml.com)
 * [PlantUML Tutorial](https://blog.anoff.io/2018-07-31-diagrams-with-plantuml/)
 * [draw.io](https://www.draw.io/)
+* [Online tool for sequence diagrams](https://sequencediagram.org/)
 
 ## Examples
