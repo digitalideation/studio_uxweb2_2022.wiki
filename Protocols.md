@@ -4,7 +4,7 @@ How would you build a cross-device application? How can devices communicate with
 Which protocols do you know? We will draw their communication patterns in [this Miro board](https://miro.com/app/board/o9J_lZaF1LU=/).
 
 ## HTTP deep dive
-Try to answer the following questions using the resources listed below
+Try to answer the following questions using the resources listed below. Answer the questions for yourself, you don't need to hand-in anything.
 * How are HTTP requests structured?
 * Which HTTP methods exist?
 * Which HTTP methods are idempotent, which are safe?
