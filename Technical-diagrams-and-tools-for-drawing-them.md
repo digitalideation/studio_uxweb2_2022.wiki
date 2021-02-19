@@ -18,4 +18,4 @@ Diagrams are an important part of a technical documentation. They help someone n
 * [Online tool for sequence diagrams](https://sequencediagram.org/)
 
 ## Examples
-As reference, you can find a system architecture and sequence diagram for the project in Studio Web & Mobile 1.
+As reference, here are a system architecture and a sequence diagram for the project in Studio Web & Mobile 1.
