@@ -8,7 +8,7 @@
         <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Node.js-and-event-driven-programming">Node.js and event driven programming</a></li>
         <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/System-architectures-and-latency">System architectures and latency</a></li>
         <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Cloud-services">Cloud Services</a></li>
-        <li ><a href=https://github.com/digitalideation/studio_webmobile2_2021/wiki/Technical-diagrams-and-tools-for-drawing-them">Technical diagrams and tools for drawing them</a></li>
+        <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Technical-diagrams-and-tools-for-drawing-them">Technical diagrams and tools for drawing them</a></li>
         <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Interactions-with-cross-device-applications">Interactions with cross device applications</a></li>
         <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Sensors-on-the-web">Sensors on the Web</a></li>
         <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Deploying-your-web-app-to-the-cloud-(with-HTTPS)">Deploying your web app to the cloud (with HTTPS)</a></li>
