@@ -1,7 +1,7 @@
 How would you build a cross-device application? How can devices communicate with each other? Which protocols do you know? How do you choose the right one?
 
 ## Your task
-* Research HTTP, WebSocket, WebRTC and Server-sent events. For each protocol, draw the communication patterns in [this Miro board](https://miro.com/app/board/o9J_lZaF1LU=/). HTTP is already there as an example.
+* Research HTTP, WebSocket, WebRTC and Server-sent events. There are some resources below, you can also find additional ones or use Wikipedia. For each protocol, draw the communication patterns in [this Miro board](https://miro.com/app/board/o9J_lZaF1LU=/). HTTP is already there as an example.
 * Read the HTTP deep dive section below and try to anwser the questions.
 * Do the Postman exercise.
 * Do the socket.io tutorial.
