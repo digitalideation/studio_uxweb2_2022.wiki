@@ -14,8 +14,7 @@
         <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Deploying-your-web-app-to-the-cloud-(with-HTTPS)">Deploying your web app to the cloud (with HTTPS)</a></li>
 </ul></li>
      <li>Design
-     <ul><li><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Op-Art">Op Art</a></li>
-     <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Playful-CSS">Playful CSS</a></li>
+     <ul><li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Playful-CSS">Playful CSS</a></li><li><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Op-Art">Op Art</a></li>
      <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Illustrator,-SVG,-SASS">Illustrator, SVG, SASS</a></li>
      <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/CSS-Animationen-per-Javascript-steuern">Javascript Events und CSS</a></li>
      <li ><a href="https://github.com/digitalideation/studio_webmobile2_2021/wiki/Protokolle">Protokolle</a></li>
