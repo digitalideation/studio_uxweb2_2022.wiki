@@ -12,3 +12,12 @@ Zuerst müsst ihr Node installieren und dann arbeiten wir uns gemeinsam durch di
 * Node installieren über Website https://nodejs.org/en/
 * https://www.youtube.com/watch?v=bjULmG8fqc8 (Teil 1 - 5)
 * Musterlösung
+
+## Terminal Befehle um ein neues Projekt zu erstellen
+`npm init` <br/>
+`npm install express`<br/>
+`npm install socket.io`<br/>
+Server starten, voraussgesetzt du bist im richtigen directory, ansonsten mit `cd <pfad ins directory>`  ins directory wechseln. server.js ist der Name des Files mit dem Server Code. Es kann natürlich auch anders heissen.<br/>
+`node server.js` <br/>
+Server stoppen:<br/>
+Control C
