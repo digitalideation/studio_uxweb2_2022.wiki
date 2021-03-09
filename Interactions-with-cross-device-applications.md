@@ -7,6 +7,6 @@ The research paper describes 3 phases of interaction with cross-device applicati
 * Brainstorm in the group for interaction techniques that you could use in your own project.
 
 ## Resources
-* * [Cross-device taxonomy research paper](https://fbrudy.net/content/01-projects/19-cross-device-taxonomy/cross-device-taxonomy-chi-2019.pdf) (you should know it already from the introduction)
-* * [Gaze example](https://www.youtube.com/watch?v=M4cbKWrA64g)
-* * [Micro-mobility and f-formations example](https://www.youtube.com/watch?v=vxCbvhiU3BQ)
+* [Cross-device taxonomy research paper](https://fbrudy.net/content/01-projects/19-cross-device-taxonomy/cross-device-taxonomy-chi-2019.pdf) (you should know it already from the introduction)
+* [Gaze example](https://www.youtube.com/watch?v=M4cbKWrA64g)
+* [Micro-mobility and f-formations example](https://www.youtube.com/watch?v=vxCbvhiU3BQ)
