@@ -25,3 +25,6 @@ For Docker etc.
 
 ## Cost
 Cloud services can quickly add up. If you use a credit card, keep a close eye on the cost. Cloud services sometimes offer free tiers for hobby projects without requiring credit cards. Through [Github for education](https://education.github.com/pack) you can also get credit for various services, including domain names and cloud hosting (Heroku, Digital Ocean).
+
+## Docker useful commands
+* Image neu builden: docker-compose build --force-rm --no-cache nodejs webserver
