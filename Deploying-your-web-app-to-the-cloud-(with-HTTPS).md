@@ -27,7 +27,7 @@ For Docker etc.
 Cloud services can quickly add up. If you use a credit card, keep a close eye on the cost. Cloud services sometimes offer free tiers for hobby projects without requiring credit cards. Through [Github for education](https://education.github.com/pack) you can also get credit for various services, including domain names and cloud hosting (Heroku, Digital Ocean).
 
 ## Pull changes from Github and restart docker
-Due to the way volumes work in Docker, we have to change our dockerfile in the client. If we copy the files to the webroot volume inside client dockefile, it will have no effect. From the Docker documentation
+Due to the way volumes work in Docker, we have to change our dockerfile in the client. If we copy the files to the webroot volume inside the client dockerfile, it will have no effect. From the Docker documentation
 >If any build steps change the data within the volume after it has been declared, those changes will be discarded.
 
 We need the volume for communication with the Certbot, but we can copy the client files into another directory and configure NGINX accordingly.
