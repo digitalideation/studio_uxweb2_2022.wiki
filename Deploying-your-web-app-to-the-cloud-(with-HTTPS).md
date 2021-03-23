@@ -26,8 +26,40 @@ For Docker etc.
 ## Cost
 Cloud services can quickly add up. If you use a credit card, keep a close eye on the cost. Cloud services sometimes offer free tiers for hobby projects without requiring credit cards. Through [Github for education](https://education.github.com/pack) you can also get credit for various services, including domain names and cloud hosting (Heroku, Digital Ocean).
 
-## Docker useful commands
-* Webserver neu deployen:
+## Pull changes from Github and restart docker
+Due to the way volumes work in Docker, we have to change our dockerfile in the client. If we copy the files to the webroot volume inside client dockefile, it will have no effect. From the Docker documentation
+>If any build steps change the data within the volume after it has been declared, those changes will be discarded.
+
+We need the volume for communication with the Certbot, but we can copy the client files into another directory and configure NGINX accordingly.
+In docker-compose volumes should look as follows:
+
+```
+volumes:
+    certbot-etc:
+    certbot-var:
+    web-root:
+    dhparam:
+      driver: local
+      driver_opts:
+        type: none
+        device: /home/web3/Web2Project/dhparam/
+        o: bind
+```
+
+In the client file, in the docker file the copy command should look as follows:
+```
+COPY --from=build-stage /app/dist /var/www/vue
+```
+
+And in your NGINX configuration make sure to change the webroot for HTTPS
+
+```
+        root /var/www/vue;
+
+```
+
+With those configurations, you can trigger a new deployment with the commands below.
+
 ```
 docker-compose stop webserver
 docker-compose build --force-rm --no-cache webserver
