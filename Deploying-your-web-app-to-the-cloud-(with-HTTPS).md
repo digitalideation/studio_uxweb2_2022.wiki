@@ -46,7 +46,7 @@ volumes:
         o: bind
 ```
 
-In the client file, in the docker file the copy command should look as follows:
+In the client docker file the copy command should look as follows:
 ```
 COPY --from=build-stage /app/dist /var/www/vue
 ```
