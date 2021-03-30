@@ -8,7 +8,7 @@ Die Sensoren der mobilen Geräte könnten benutzt werden, um die Applikation auf
 (*) Auf [Illias](https://elearning.hslu.ch/ilias/ilias.php?ref_id=4764734&cmdClass=ilobjfoldergui&cmdNode=zp:q1&baseClass=ilRepositoryGUI) findet ihr einen Artikel des Informationsdesigners Edward Tufte über Layering und Separation von Information in Visualisierungen.
 
 ## Deliverables
-Gemäss [Dokumentation DI](files/doku.pdf)
+Gemäss [Dokumentation DI](https://elearning.hslu.ch/ilias/goto.php?target=file_4925468_download)
 * Kurzbeschrieb
 * Screenshots
 * Video / Screencast
