@@ -20,7 +20,7 @@ Zusätzlich Fokus I
 * Sequenzdiagramm von einer wichtigen Kommunikationssequenz
 
 Zusätzlich Fokus D
-* Designentwicklung
+* Designentwicklung, Präsentation
 
 # Projekte 2020
 ## Auswahl Screenshots
