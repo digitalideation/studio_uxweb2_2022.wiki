@@ -19,6 +19,8 @@ Zusätzlich Fokus I
 * Architekturdiagramm
 * Sequenzdiagramm von einer wichtigen Kommunikationssequenz
 
+Zusätzlich Fokus D
+* Designentwicklung
 
 # Projekte 2020
 ## Auswahl Screenshots
