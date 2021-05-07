@@ -61,9 +61,9 @@ And in your NGINX configuration make sure to change the webroot for HTTPS
 With those configurations, you can trigger a new deployment with the commands below.
 
 ```
-docker-compose stop webserver
-docker-compose build --force-rm --no-cache webserver
-docker-compose up  --no-dep webserver
+docker-compose down
+docker-compose build --force-rm --no-cache nodejs webserver
+docker-compose up -d
 ```
 
 You can find the complete configuration files here: [https://github.com/OblivionLS/Web2Project/tree/maria](https://github.com/OblivionLS/Web2Project/tree/maria)
