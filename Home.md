@@ -1,8 +1,7 @@
 Projektbriefing
 
 # Device Dance – Multi Device Applikation
-Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Applikationen zu verstehen, was aber, falls sich beliebig Devices zuschalten könnten und die Applikation würde automatisch auf den gesamten verfügbaren Platz reagieren? (*)<br/><br/> Was, wenn Reihenfolge, Grösse und Position der Devices bekannt wäre? Das Design und die Entwicklung von Cross Device Applikationen ist ein aktives Forschungsfeld ([siehe hier](https://github.com/digitalideation/
-studio_uxweb2_2022/wiki/Introduction-to-cross-device-applications)). Es gibt noch nicht so viele Anwendungen auf dem Markt. Das Studio WebMobile 2 setzt somit bewusst einen Rahmen, der auch Experimente zulässt.
+Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Applikationen zu verstehen, was aber, falls sich beliebig Devices zuschalten könnten und die Applikation würde automatisch auf den gesamten verfügbaren Platz reagieren? (*)<br/><br/> Was, wenn Reihenfolge, Grösse und Position der Devices bekannt wäre? Das Design und die Entwicklung von Cross Device Applikationen ist ein aktives Forschungsfeld ([siehe hier](https://github.com/digitalideation/studio_uxweb2_2022/wiki/Introduction-to-cross-device-applications)). Es gibt noch nicht so viele Anwendungen auf dem Markt. Das Studio WebMobile 2 setzt somit bewusst einen Rahmen, der auch Experimente zulässt.
 Das Ziel ist es, eine beliebige Anzahl von Maschinen zu benutzen, um Interaktionen zu ermöglichen / ein Spiel oder Ablauf aus Sound und / oder Visuellem zu schaffen.<br/><br/>
 Die Sensoren der mobilen Geräte könnten benutzt werden, um die Applikation auf dem Desktop zu steuern oder Funktionen zu erweitern. Der Abstraktions-/Detaillierungsgrad könnte sich verändern, je nachdem wieviel Platz vorhanden ist.  Die Devices könnten auch als Teil einer Gesamtbildfläche bespielt werden. Auf jedem angeschlossenen Gerät könnte sich die Applikation fortsetzen, antworten, verändern.  Statt eines Chat-Protokolls könnten Informationen über Farben, Proportionen, Sound etc. direkt zwischen den Geräten ausgetauscht werden.<br/><br/>
 
@@ -23,7 +22,7 @@ Zusätzlich Fokus I
 Zusätzlich Fokus D
 * Designentwicklung, Präsentation
 
-# Projekte 2020
+# Projekte 2020 und 2021
 ## Auswahl Screenshots
 [[images/Arbeiten_2020/Giada.jpg\| width=600px]]<br/>Giada Rastelli<br/>
 [[images/Arbeiten_2020/Karin-Fischer.jpg\| width=600px]]<br/>Karin Fischer<br/>
@@ -58,6 +57,12 @@ https://github.com/giadarastelli/ripple-effect-animation<br/>
 **Christoph Schmid**<br/>
 Github: https://github.com/Captainelvis/FlowField<br/>
 Link: https://flowfield.herokuapp.com<br/>
+**Jonas Wolter**<br/>
+Github: https://github.com/moonclimber1/soap-bubbles<br/>
+**Lena Schütz**<br/>
+Github: https://github.com/OblivionLS/Web2Project<br/>
+Link: https://www.majestic-flap.ml<br/>
+
 
 # Inspiration -- Projekte
 * [Digital Ballet](https://www.maind.supsi.ch/portfolio/2015-16/cas1/piano-synth)
