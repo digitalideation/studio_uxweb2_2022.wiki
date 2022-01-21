@@ -9,4 +9,4 @@ Im Gegensatz dazu wurde mit WebSocket (WS) eine Möglichkeit des dynamischen Abr
 ## Weiterführend
 * Schau das Tutorial zum HTTP Protokoll: https://www.linkedin.com/learning/perl-cgi-programmierung/das-http-protokoll-und-die-ubertragungsmethoden-get-und-post
 * Websocket: https://www.ionos.de/digitalguide/websites/web-entwicklung/was-ist-websocket/
-* Seite für Informatiker in diesem Wiki: https://github.com/digitalideation/studio_webmobile2_2021/wiki/Protocols
+* Seite für Informatiker in diesem Wiki: https://github.com/digitalideation/studio_uxweb2_2022/wiki/Protocols

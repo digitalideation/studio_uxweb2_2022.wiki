@@ -1,15 +1,16 @@
 Projektbriefing
 
 # Device Dance – Multi Device Applikation
-Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Applikationen zu verstehen, was aber, falls sich beliebig Devices zuschalten könnten und die Applikation würde automatisch auf den gesamten verfügbaren Platz reagieren? (*)<br/><br/> Was, wenn Reihenfolge, Grösse und Position der Devices bekannt wäre? Das Design und die Entwicklung von Cross Device Applikationen ist ein aktives Forschungsfeld ([siehe hier](https://github.com/digitalideation/studio_webmobile2_2021/wiki/Introduction-to-cross-device-applications)). Es gibt noch nicht so viele Anwendungen auf dem Markt. Das Studio WebMobile 2 setzt somit bewusst einen Rahmen, der auch Experimente zulässt.
+Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Applikationen zu verstehen, was aber, falls sich beliebig Devices zuschalten könnten und die Applikation würde automatisch auf den gesamten verfügbaren Platz reagieren? (*)<br/><br/> Was, wenn Reihenfolge, Grösse und Position der Devices bekannt wäre? Das Design und die Entwicklung von Cross Device Applikationen ist ein aktives Forschungsfeld ([siehe hier](https://github.com/digitalideation/
+studio_uxweb2_2022/wiki/Introduction-to-cross-device-applications)). Es gibt noch nicht so viele Anwendungen auf dem Markt. Das Studio WebMobile 2 setzt somit bewusst einen Rahmen, der auch Experimente zulässt.
 Das Ziel ist es, eine beliebige Anzahl von Maschinen zu benutzen, um Interaktionen zu ermöglichen / ein Spiel oder Ablauf aus Sound und / oder Visuellem zu schaffen.<br/><br/>
 Die Sensoren der mobilen Geräte könnten benutzt werden, um die Applikation auf dem Desktop zu steuern oder Funktionen zu erweitern. Der Abstraktions-/Detaillierungsgrad könnte sich verändern, je nachdem wieviel Platz vorhanden ist.  Die Devices könnten auch als Teil einer Gesamtbildfläche bespielt werden. Auf jedem angeschlossenen Gerät könnte sich die Applikation fortsetzen, antworten, verändern.  Statt eines Chat-Protokolls könnten Informationen über Farben, Proportionen, Sound etc. direkt zwischen den Geräten ausgetauscht werden.<br/><br/>
 
-(*) Auf [Illias](https://elearning.hslu.ch/ilias/ilias.php?ref_id=4764734&cmdClass=ilobjfoldergui&cmdNode=zp:q1&baseClass=ilRepositoryGUI) findet ihr einen Artikel des Informationsdesigners Edward Tufte über Layering und Separation von Information in Visualisierungen.
+(*) Auf [Illias TODO](https://elearning.hslu.ch/ilias/ilias.php?ref_id=4764734&cmdClass=ilobjfoldergui&cmdNode=zp:q1&baseClass=ilRepositoryGUI) findet ihr einen Artikel des Informationsdesigners Edward Tufte über Layering und Separation von Information in Visualisierungen.
 
 ## Deliverables
-Abgabe auf [Ilias](https://elearning.hslu.ch/ilias/ilias.php?baseClass=ilExerciseHandlerGUI&ref_id=4925473&cmd=showOverview) bis am 16. April.
-Gemäss [Dokumentation DI](https://elearning.hslu.ch/ilias/goto.php?target=file_4925468_download).
+Abgabe auf [Ilias TODO](https://elearning.hslu.ch/ilias/ilias.php?baseClass=ilExerciseHandlerGUI&ref_id=4925473&cmd=showOverview) bis am 15. April.
+Gemäss [Dokumentation DI TODO](https://elearning.hslu.ch/ilias/goto.php?target=file_4925468_download).
 * Kurzbeschrieb
 * Screenshots
 * Video / Screencast

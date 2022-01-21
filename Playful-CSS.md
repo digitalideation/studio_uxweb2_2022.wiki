@@ -1,6 +1,6 @@
 # Übung
 Briefing: Gestalte eine zyklische Animation ausgehend ausgehend von einem Werk aus der Op-Art. Überlege, welche Art der Bewegung im Werk optisch bereits angelegt ist und interpretiere diese. <br/> 
-[Auf dieser Seite findest du ein paar Namen und Werke als Beispiele. ](https://github.com/digitalideation/studio_webmobile2_2021/wiki/Op-Art/)
+[Auf dieser Seite findest du ein paar Namen und Werke als Beispiele. ](https://github.com/digitalideation/studio_uxweb2_2022/wiki/Op-Art/)
 <br/>
 In unserem Zusammenhang ist Op-Art interessant. Zum einen, weil die Werke oft sehr parametrisch aufgebaut sind. <br/>
 Zum anderen, weil sie eine Bewegung implizieren – man hat das Gefühl, etwas bewegt sich, könnte sich bewegen – oder 'sieht' eine Bewegung, die aber nicht da ist. <br/><br/>
