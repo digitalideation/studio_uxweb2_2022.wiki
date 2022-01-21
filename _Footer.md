@@ -1,1 +1,1 @@
-Studio Web&Mobile Design & Engineering 2 – 2021 ©Digital Ideation, HSLU, Maria Husmann und Hanna Züllig
+Studio UX 2 and Web&Mobile Design & Engineering 2 – 2022 ©Digital Ideation, HSLU, Angie Born, Guillaume Masssol, Maria Husmann und Hanna Züllig
