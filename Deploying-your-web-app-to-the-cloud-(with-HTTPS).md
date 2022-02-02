@@ -20,6 +20,7 @@ For Docker etc.
 * [OpenSSL](https://www.openssl.org/)
 * [Linux command line cheatsheet](https://cheatography.com/davechild/cheat-sheets/linux-command-line/)
 * [Putty: SSH client for Windows](https://www.putty.org/)
+* [SSH with VS Code](https://code.visualstudio.com/docs/remote/ssh)
 * [Tutorial: how to build a Node.js application with Docker](https://www.digitalocean.com/community/tutorials/how-to-build-a-node-js-application-with-docker)
 * **[Tutorial: How To Secure a Containerized Node.js Application with Nginx, Let's Encrypt, and Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose?)**
 
