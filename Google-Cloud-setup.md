@@ -1,3 +1,5 @@
+# Setting up your app in the Google cloud with HTTPS
+These are instructions to setup your applications in the Google Cloud Compute platform.
 
 ## Dockerize your app
 - [Install Docker](https://docs.docker.com/get-docker/) on your computer
@@ -63,13 +65,12 @@ Host 34.116.234.56
 
 
 ## Deploying your application to the VM and configuring HTTPS
-- Install Docker on the VM using the [instructions for Debian](https://docs.docker.com/engine/install/debian/#install-using-the-repository).
+- Open a terminal in VS code and install Docker on the VM using the [instructions for Debian](https://docs.docker.com/engine/install/debian/#install-using-the-repository).
 - Allow your user to run Docker [by following these steps](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
-- Open a terminal in VS code and [install docker on your remote machine](https://docs.docker.com/engine/install/debian/)
 - Install [Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-18-04). Step 1 only.
 - Follow [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose?)
-- You can skip step 1 and use your dockerized app. You may need to move into a subfolder (it is called node_project in the tutorial). If you changed `COPY --chown=node:node . .`, you will have to bring it back to make it work on Linux. 
-- You can do all file creations and editing through the VS Code UI instead of the command line if you prefer.
+- You can skip step 1 and use your dockerized app. You may need to move it into a subfolder (it is called node_project in the tutorial). If you changed `COPY --chown=node:node . .`, you will have to bring it back to make it work on Linux. 
+- You can do all file creations and edits through the VS Code UI instead of the command line if you prefer.
 - Make sure you have a domain and that it points to the IP of your VM. Remember that the IP changes, every time you restart the VM.
 - Step 3 in the tutorial assumes you have all you files to be served in a folder called "views". If you are still working with the socket.io tutorial code, you can let nodejs serve the index.html and you can just not bind that volume to a local path. Otherwise bind this to where your static web files are stored.
 - After Step 3 you should be able to access your application under your domain name without https, for example http://chat.mariahusmann.ch. 
@@ -105,4 +106,4 @@ Host 34.116.234.56
 ## Example with a Vue frontend and a node.js server
 If you have a Vue (or React etc) application, you will have an additional build step and the setup becomes slightly more complex. Jonas Wolter from the 2021 class has a nice public implementation that you can use as a reference. [Github repository](https://github.com/moonclimber1/soap-bubbles)
 
-He has also setup an [automatic deployment](https://github.com/moonclimber1/soap-bubbles/blob/master/.github/workflows/deploy.yml) of commits to Github.
+He has also setup an [automatic deployment](https://github.com/moonclimber1/soap-bubbles/blob/master/.github/workflows/deploy.yml) of commits from Github to the VM.

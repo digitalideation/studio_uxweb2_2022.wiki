@@ -7,7 +7,7 @@ Accessing most sensor APIs or the camera requires that your web application is s
 An easy way to deploy a Node.js application to the cloud is [Heroku](https://www.heroku.com/). Heroku falls into the Platform-as-a-service model. You don't have to install or maintain Node.js, but you only have to specify the version you want to use. You get HTTPS out of the box with a URL in the Heroku domain. I recommend this approach, if you want to focus on the development of your application instead of administrating your infrastructure.
 
 ### Option 2: Docker, NGINX, Let's Encrypt
-A more complex approach is to use an Infrastructure-as-a-service provider (such as AWS EC2, Digital Ocean, Google Compute Engine) and Docker to deploy our application. To get HTTPS, you can use NGINX and Let's Encrypt. I recommend this approach if you want to learn more about cloud deployment and infrastructure. This approach requires that you register a domain name (or I can give one from my own domain). In this approach, you will use the Linux command line and SSH.
+A more complex approach is to use an Infrastructure-as-a-service provider (such as AWS EC2, Digital Ocean, Google Compute Engine) and Docker to deploy our application. To get HTTPS, you can use NGINX and Let's Encrypt. I recommend this approach if you want to learn more about cloud deployment and infrastructure. This approach requires that you register a domain name (or I can give one from my own domain). In this approach, you will use the Linux command line and SSH. Follow this [more detailed instructions](Deploying-your-web-app-to-the-cloud-(with-HTTPS).md)
 
 ## Resources
 For Heroku
@@ -27,44 +27,3 @@ For Docker etc.
 ## Cost
 Cloud services can quickly add up. If you use a credit card, keep a close eye on the cost. Cloud services sometimes offer free tiers for hobby projects without requiring credit cards. Through [Github for education](https://education.github.com/pack) you can also get credit for various services, including domain names and cloud hosting (Heroku, Digital Ocean). This year we received a Google Cloud Educational Grant which gives each students a credit of $25 and allows you to sign up without using a credit card.
 
-## Pull changes from Github and restart docker
-Due to the way volumes work in Docker, we have to change our dockerfile in the client. If we copy the files to the webroot volume inside the client dockerfile, it will have no effect. From the Docker documentation
->If any build steps change the data within the volume after it has been declared, those changes will be discarded.
-
-We need the volume for communication with the Certbot, but we can copy the client files into another directory and configure NGINX accordingly.
-In docker-compose volumes should look as follows:
-
-```
-volumes:
-    certbot-etc:
-    certbot-var:
-    web-root:
-    dhparam:
-      driver: local
-      driver_opts:
-        type: none
-        device: /home/web3/Web2Project/dhparam/
-        o: bind
-```
-
-In the client docker file the copy command should look as follows:
-```
-COPY --from=build-stage /app/dist /var/www/vue
-```
-
-And in your NGINX configuration make sure to change the webroot for HTTPS
-
-```
-        root /var/www/vue;
-
-```
-
-With those configurations, you can trigger a new deployment with the commands below.
-
-```
-docker-compose down
-docker-compose build --force-rm --no-cache nodejs webserver
-docker-compose up -d
-```
-
-You can find the complete configuration files here: [https://github.com/OblivionLS/Web2Project/tree/maria](https://github.com/OblivionLS/Web2Project/tree/maria)
