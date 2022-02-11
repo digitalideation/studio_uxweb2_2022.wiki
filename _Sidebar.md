@@ -12,6 +12,7 @@
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2022/wiki/Interactions-with-cross-device-applications">Interactions with cross device applications</a></li>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2022/wiki/Sensors-on-the-web">Sensors on the Web</a></li>
         <li ><a href="https://github.com/digitalideation/studio_uxweb2_2022/wiki/Deploying-your-web-app-to-the-cloud-(with-HTTPS)">Deploying your web app to the cloud (with HTTPS)</a></li>
+        <li ><a href="https://github.com/digitalideation/studio_uxweb2_2022/wiki/Google-Cloud-setup">Google Cloud Setup</a></li>
 </ul></li>
      <li>Design
      <ul><li ><a href="https://github.com/digitalideation/studio_uxweb2_2022/wiki/Playful-CSS">Playful CSS</a></li><li><a href="https://github.com/digitalideation/studio_uxweb2_2022/wiki/Op-Art">Op Art</a></li>
