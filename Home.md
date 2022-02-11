@@ -5,15 +5,16 @@ Wir sind uns gewohnt, die Begrenzungen unserer Devices als Begrenzungen von Appl
 Das Ziel ist es, eine beliebige Anzahl von Maschinen zu benutzen, um Interaktionen zu ermöglichen / ein Spiel oder Ablauf aus Sound und / oder Visuellem zu schaffen.<br/><br/>
 Die Sensoren der mobilen Geräte könnten benutzt werden, um die Applikation auf dem Desktop zu steuern oder Funktionen zu erweitern. Der Abstraktions-/Detaillierungsgrad könnte sich verändern, je nachdem wieviel Platz vorhanden ist.  Die Devices könnten auch als Teil einer Gesamtbildfläche bespielt werden. Auf jedem angeschlossenen Gerät könnte sich die Applikation fortsetzen, antworten, verändern.  Statt eines Chat-Protokolls könnten Informationen über Farben, Proportionen, Sound etc. direkt zwischen den Geräten ausgetauscht werden.<br/><br/>
 
-(*) Auf [Illias TODO](https://elearning.hslu.ch/ilias/ilias.php?ref_id=4764734&cmdClass=ilobjfoldergui&cmdNode=zp:q1&baseClass=ilRepositoryGUI) findet ihr einen Artikel des Informationsdesigners Edward Tufte über Layering und Separation von Information in Visualisierungen.
+(*) Auf [Illias](https://elearning.hslu.ch/ilias/goto.php?target=file_5330308_download&client_id=hslu) findet ihr einen Artikel des Informationsdesigners Edward Tufte über Layering und Separation von Information in Visualisierungen.
 
 ## Deliverables
 Abgabe auf [Ilias TODO](https://elearning.hslu.ch/ilias/ilias.php?baseClass=ilExerciseHandlerGUI&ref_id=4925473&cmd=showOverview) bis am 15. April.
-Gemäss [Dokumentation DI TODO](https://elearning.hslu.ch/ilias/goto.php?target=file_4925468_download).
+Gemäss [Dokumentation DI](https://elearning.hslu.ch/ilias/goto.php?target=file_5330309_download&client_id=hslu).
 * Kurzbeschrieb
 * Screenshots
 * Video / Screencast
-* Code als Zip oder Link zu Github
+* Code als Zip 
+* Link zu Github (optional)
 
 Zusätzlich Fokus I
 * Architekturdiagramm
