@@ -16,6 +16,7 @@ Diagrams are an important part of a technical documentation. They help someone n
 * [PlantUML Tutorial](https://blog.anoff.io/2018-07-31-diagrams-with-plantuml/)
 * [draw.io](https://www.draw.io/)
 * [Online tool for sequence diagrams](https://sequencediagram.org/)
+* [Mermaid](https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/)
 
 ## Examples
 As reference, here are a system architecture and a sequence diagram for the project in Studio Web & Mobile 1.
