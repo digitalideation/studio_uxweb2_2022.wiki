@@ -43,6 +43,11 @@ https://tympanus.net/codrops/2019/02/19/svg-filter-effects-creating-texture-with
 ***
 ### Übung1
 Arbeite durch das Tutorial von Florence Maurice: https://www.linkedin.com/learning/animationen-in-css3/willkommen-zu-animationen-in-css3-2
+
+Alternative ohne LinkedIn Learning: 
+- https://learn.shayhowe.com/advanced-html-css/css-transforms/ (transforms)
+- https://learn.shayhowe.com/advanced-html-css/transitions-animations/ (transitions)
+
 ### Übung2
 Platziere eine Form in der Mitte des Screens und animiere über transform einzelne Eigenschaften der Form. <br/>
 Beispiel:<br/>
