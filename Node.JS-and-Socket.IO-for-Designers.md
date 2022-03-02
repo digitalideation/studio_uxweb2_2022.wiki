@@ -11,7 +11,7 @@ Das WebSocket-Protokoll ist ein Netzwerkprotokoll, das entworfen wurde, um eine 
 Zuerst müsst ihr Node installieren und dann arbeiten wir uns gemeinsam durch dieses Tutorial und bauen eine einfache Muster Applikation, die Daten zwischen Geräten überträgt.
 * Node installieren über Website https://nodejs.org/en/
 * https://www.youtube.com/watch?v=bjULmG8fqc8 (Teil 1 - 5)
-* Musterlösung
+* [Musterlösung](https://github.com/digitalideation/studio_uxweb2_2022/tree/main/shiffman_Muster)
 
 ## Terminal Befehle um ein neues Projekt zu erstellen und Server zu starten
 `npm init` <br/>
