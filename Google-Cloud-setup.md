@@ -35,13 +35,13 @@ CMD [ "node", "server.js" ]
 - You will get instructions by email from me, how to get a Google Cloud account with 25$ credit.
 - Log into your account and create a VM instance (Compute engine => VM Instances => Create Instance)
 - Note the monthly estimates that your instance will cost. Consider whether latency is important to your application and choose a region accordingly. I had problems running the setup on e2-micro (in the picture below) and later switched to e2-medium.
-![VM configuration](/images/cloud/vm.png)
+![VM configuration](images/cloud/vm.png)
 
 - In the firewall settings make sure to allow HTTP and HTTPS traffic.
-![Firewall](/images/cloud/firewall.png)
+![Firewall](images/cloud/firewall.png)
 
 - Add your ssh public key. Generate one if you don't have one yet needed using [these instructions](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent))
-![SSH](/images/cloud/ssh.png)
+![SSH](images/cloud/ssh.png)
 
 - Don't forget to shut down your VM, when you are not using it. That way you can avoid unnecessary costs.
 
