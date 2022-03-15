@@ -3,7 +3,7 @@ These are instructions to setup your applications in the Google Cloud Compute pl
 
 ## Dockerize your app
 - [Install Docker](https://docs.docker.com/get-docker/) on your computer
-- Follow [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-build-a-node-js-application-with-docker). You can skip step 2 and instead use your application. You can also skip the part about publishing to Dockerhub (step 4).
+- Follow [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-build-a-node-js-application-with-docker). You can skip step 1 and 2 and instead use your application. You can also skip the part about publishing to Dockerhub (step 4).
 - Note that I had to change the following line in the tutorial from `COPY --chown=node:node . .` to `COPY . .` on my Windows machine.
 - Make sure that the port in the Dockerfile matches your port in the node.js application and that your execute the right file in the last line.
 - Inspect your images and container in VS Code with the [Docker extension](https://code.visualstudio.com/docs/containers/overview). 
