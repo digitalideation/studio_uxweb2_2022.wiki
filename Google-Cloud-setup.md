@@ -69,7 +69,7 @@ Host 34.116.234.56
 - Allow your user to run Docker [by following these steps](https://docs.docker.com/engine/install/linux-postinstall/#manage-docker-as-a-non-root-user)
 - Install [Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-install-docker-compose-on-ubuntu-18-04). Step 1 only.
 - Follow [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose?)
-- You can skip step 1 and use your dockerized app. You may need to move it into a subfolder (it is called node_project in the tutorial). If you changed `COPY --chown=node:node . .`, you will have to bring it back to make it work on Linux. 
+- You can use your dockerized app in Step 1. You may need to move it into a subfolder (it is called node_project in the tutorial). If you changed `COPY --chown=node:node . .`, you will have to bring it back to make it work on Linux. 
 - You can do all file creations and edits through the VS Code UI instead of the command line if you prefer.
 - Make sure you have a domain and that it points to the IP of your VM. Remember that the IP changes, every time you restart the VM.
 - Step 3 in the tutorial assumes you have all you files to be served in a folder called "views". If you are still working with the socket.io tutorial code, you can let nodejs serve the index.html and you can just not bind that volume to a local path. Otherwise bind this to where your static web files are stored.
