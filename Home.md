@@ -15,6 +15,7 @@ Gemäss [Dokumentation DI](https://elearning.hslu.ch/ilias/goto.php?target=file_
 * Video / Screencast
 * Code als Zip 
 * Link zu Github (optional)
+* Link zur laufenden Applikation (optional)
 
 Zusätzlich Fokus I
 * Architekturdiagramm
